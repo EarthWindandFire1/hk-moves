@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "database": "smartcity_demo",
+  "archive": "smartcity.archive.gz",
+  "createdAt": "2026-11-29T11:01:02Z",
+  "sha256": "5a74baaede4d28084f2917a0f705b19d9ea457bb36cdb457739b3410068eb6b7",
+  "mongodbVersion": "9.0.4",
+  "timeZone": "Asia/Hong_Kong",
+  "originalSourceTimesPreserved": true,
+  "countsSampledAfterDump": true,
+  "collections": {
+    "mobility_history": {
+      "count": 280190,
+      "oldest": "2026-11-09T16:00:00.000Z",
+      "newest": "2026-11-29T11:01:00.000Z"
+    },
+    "mobility_latest": {
+      "count": 22,
+      "oldest": "2026-11-29T09:50:00.000Z",
+      "newest": "2026-11-29T11:01:00.000Z"
+    },
+    "observations": {
+      "count": 236,
+      "oldest": "2026-10-28T09:00:00.000Z",
+      "newest": "2026-11-29T10:00:00.000Z"
+    }
+  }
+}
